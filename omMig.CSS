@@ -1,0 +1,81 @@
+body {
+    margin: 0;
+    font-family: serif;
+    background: #0b1020;
+    color: white;
+}
+
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 40px;
+    background: #0a0f2a;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+
+.main {
+    display: flex;
+    justify-content: space-between;
+    padding: 60px;
+}
+
+.text {
+    width: 60%;
+}
+
+h1 {
+    font-size: 48px;
+    margin: 0;
+}
+
+p {
+    line-height: 1.6;
+}
+
+.image img {
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.timeline {
+    margin: 60px;
+    position: relative;
+    height: 120px;
+}
+
+.line {
+    position: absolute;
+    top: 60px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: white;
+}
+
+.point {
+    position: absolute;
+    top: 20px;
+    text-align: center;
+}
+
+.point div {
+    height: 80px;
+    width: 2px;
+    background: white;
+    margin: 10px auto;
+}
+
+.p1 { left: 10%; }
+
+.p2 { left: 45%; }
+
+.p3 { left: 80%; }

@@ -1,0 +1,52 @@
+body {
+  margin: 0;
+  background: #0b1020;
+  color: white;
+  font-family: serif;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 40px;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+.title {
+  font-size: 24px;
+}
+
+.form {
+  margin: 80px 60px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.row label {
+  width: 140px;
+  font-size: 20px;
+}
+
+.row input {
+  height: 25px;
+  width: 250px;
+  background: #ddd;
+  border: none;
+}
+
+.long {
+  width: 550px;
+}
+
+.two {
+  gap: 60px;
+}

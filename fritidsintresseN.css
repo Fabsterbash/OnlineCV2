@@ -1,0 +1,38 @@
+body {
+  margin: 0;
+  background: #0b1020;
+  color: white;
+  font-family: serif;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 40px;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+.boxes {
+  display: flex;
+  justify-content: space-around;
+  margin: 60px;
+}
+
+.box {
+  background: #1a1a3a;
+  width: 25%;
+  padding: 20px;
+}
+
+.box h2 {
+  text-align: center;
+}
+
+.box p {
+  line-height: 1.6;
+}
